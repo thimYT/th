@@ -30,8 +30,8 @@
           "traits": []
         },
         {
-          "inv_id": 36,
-          "item_id": 2,
+          "inv_id": 37,
+          "item_id": 3,
           "mutation": "normal",
           "traits": []
         }
@@ -54,7 +54,7 @@
       "last_seen": 1795889885
     }
   },
-  "next_inv_id": 37,
+  "next_inv_id": 38,
   "promocodes": {
     "BRAINDROP": {
       "stock": 1,
@@ -289,6 +289,23 @@
         "mutation_icon": "/images/mutation.png",
         "mutation_mult": 1.0,
         "price": 7.0
+      },
+      {
+        "ts": 1795953882,
+        "user_id": "8484069322",
+        "username": "",
+        "first_name": "Temofey prime @Brainrot_Battle",
+        "photo_url": "https://t.me/i/userpic/320/n070dQV6aSk-Uji2mpBqleZeFEfoR88J_ozlC0v_fxHLdd5xEFPv1zgsgExUz2o-.svg",
+        "source": "upgrade",
+        "item_id": 3,
+        "name": "Los Mobilis",
+        "rarity": "common",
+        "image": "/images/item3.png",
+        "fallback": "🪖",
+        "mutation": "normal",
+        "mutation_icon": "/images/mutation.png",
+        "mutation_mult": 1.0,
+        "price": 9.0
       }
     ]
   },
