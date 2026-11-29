@@ -12,14 +12,7 @@
     },
     "8007781318": {
       "balance": 0.0,
-      "inventory": [
-        {
-          "inv_id": 24,
-          "item_id": 1,
-          "mutation": "normal",
-          "traits": []
-        }
-      ],
+      "inventory": [],
       "last_free_case": 1795947534,
       "last_daily_bonus": 0,
       "username": "Mr_PodPivasnik",
