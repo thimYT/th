@@ -21,17 +21,11 @@
       "last_seen": 1795947579
     },
     "8484069322": {
-      "balance": 9.0,
+      "balance": 14.0,
       "inventory": [
         {
           "inv_id": 21,
           "item_id": 16,
-          "mutation": "normal",
-          "traits": []
-        },
-        {
-          "inv_id": 25,
-          "item_id": 1,
           "mutation": "normal",
           "traits": []
         }
