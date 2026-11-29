@@ -21,8 +21,15 @@
       "last_seen": 1795947579
     },
     "8484069322": {
-      "balance": 51.0,
-      "inventory": [],
+      "balance": 20.0,
+      "inventory": [
+        {
+          "inv_id": 32,
+          "item_id": 35,
+          "mutation": "normal",
+          "traits": []
+        }
+      ],
       "last_free_case": 1795953527,
       "last_daily_bonus": 1795887068,
       "username": "",
@@ -31,7 +38,7 @@
       "last_seen": 1795953727
     },
     "8450028899": {
-      "balance": 0.0,
+      "balance": 3.1,
       "inventory": [],
       "last_free_case": 1795889787,
       "last_daily_bonus": 0,
@@ -41,7 +48,7 @@
       "last_seen": 1795889885
     }
   },
-  "next_inv_id": 32,
+  "next_inv_id": 33,
   "promocodes": {
     "BRAINDROP": {
       "stock": 1,
@@ -191,6 +198,23 @@
         "mutation_icon": "/images/mutation.png",
         "mutation_mult": 1.0,
         "price": 18.0
+      },
+      {
+        "ts": 1795953760,
+        "user_id": "8484069322",
+        "username": "",
+        "first_name": "Temofey prime @Brainrot_Battle",
+        "photo_url": "https://t.me/i/userpic/320/n070dQV6aSk-Uji2mpBqleZeFEfoR88J_ozlC0v_fxHLdd5xEFPv1zgsgExUz2o-.svg",
+        "source": "case",
+        "item_id": 35,
+        "name": "Rosetti",
+        "rarity": "epic",
+        "image": "/images/item35.png",
+        "fallback": "🐉",
+        "mutation": "normal",
+        "mutation_icon": "/images/mutation.png",
+        "mutation_mult": 1.0,
+        "price": 53.0
       }
     ]
   },
