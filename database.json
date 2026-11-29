@@ -30,8 +30,8 @@
           "traits": []
         },
         {
-          "inv_id": 26,
-          "item_id": 5,
+          "inv_id": 27,
+          "item_id": 6,
           "mutation": "normal",
           "traits": []
         }
@@ -54,7 +54,7 @@
       "last_seen": 1795889885
     }
   },
-  "next_inv_id": 27,
+  "next_inv_id": 28,
   "promocodes": {
     "BRAINDROP": {
       "stock": 1,
@@ -119,6 +119,23 @@
         "mutation_icon": "/images/mutation.png",
         "mutation_mult": 1.0,
         "price": 14.0
+      },
+      {
+        "ts": 1795953604,
+        "user_id": "8484069322",
+        "username": "",
+        "first_name": "Temofey prime @Brainrot_Battle",
+        "photo_url": "https://t.me/i/userpic/320/n070dQV6aSk-Uji2mpBqleZeFEfoR88J_ozlC0v_fxHLdd5xEFPv1zgsgExUz2o-.svg",
+        "source": "upgrade",
+        "item_id": 6,
+        "name": "Bacuru",
+        "rarity": "common",
+        "image": "/images/item6.png",
+        "fallback": "🐉",
+        "mutation": "normal",
+        "mutation_icon": "/images/mutation.png",
+        "mutation_mult": 1.0,
+        "price": 16.0
       }
     ]
   },
