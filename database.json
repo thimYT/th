@@ -80,8 +80,18 @@
     }
   },
   "withdraw_requests": {},
-  "topup_requests": {},
-  "next_req_id": 1,
+  "topup_requests": {
+    "1": {
+      "user_id": "1741462977",
+      "username": "paslkek",
+      "first_name": "sewrez @Brainrot_Battle @FarmBrainrots_bot",
+      "status": "open",
+      "moderator": "",
+      "amount": null,
+      "created_at": 1796037336
+    }
+  },
+  "next_req_id": 2,
   "daily_drops": {
     "date": "2026-11-29",
     "items": [
