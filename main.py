@@ -87,7 +87,7 @@ ITEMS_DB = {
     38: {"id": 38, "name": "Cash Or Card", "price": 60, "rarity": "legendary", "image": "/images/item38.png", "fallback": "🐉"},
     111: {"id": 111, "name": "Spinny Bros", "price": 62, "rarity": "legendary", "image": "/images/item111.png", "fallback": "🐉"},
     39: {"id": 39, "name": "Ventoliero", "price": 63, "rarity": "legendary", "image": "/images/item39.png", "fallback": "🐉"},
-    112: {"id": 112, "name": "Tang Bros", "price": 65, "rarity": "legendary", "image": "/images/item111.png", "fallback": "🐉"},
+    112: {"id": 112, "name": "Tang Bros", "price": 65, "rarity": "legendary", "image": "/images/item112.png", "fallback": "🐉"},
     40: {"id": 40, "name": "Orbi Mochi", "price": 66, "rarity": "legendary", "image": "/images/item40.png", "fallback": "🐉"},
     41: {"id": 41, "name": "Pretzo Robo", "price": 70, "rarity": "mythic", "image": "/images/item41.png", "fallback": "🐉"},
     42: {"id": 42, "name": "Los Spagettis", "price": 75, "rarity": "legendary", "image": "/images/item42.png", "fallback": "🐉"},
@@ -313,6 +313,10 @@ CASES_DB = {
     6: {"id": 6, "name": "Garama", "category": "regular", "price": 100, "image": "/images/case7.png", "fallback": "💎",
         "drops": [{"item_id": 25, "weight": 30}, {"item_id": 35, "weight": 30}, {"item_id": 36, "weight": 27.5},
                   {"item_id": 53, "weight": 7.5}, {"item_id": 70, "weight": 5}]},
+        7: {"id": 7, "name": "Bros Case", "category": "regular", "price": 155, "image": "/images/case8.png", "fallback": "🐉",
+        "drops": [{"item_id": 111, "weight": 47}, {"item_id": 112, "weight": 39}, {"item_id": 67, "weight": 9.5},
+                  {"item_id": 91, "weight": 3.5}, {"item_id": 107, "weight": 1}]},
+
 }
 
 FREE_CASE_DROPS = [
