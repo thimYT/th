@@ -1,86 +1,8 @@
 {
   "users": {
-    "1789157813": {
-      "balance": 0.0,
-      "inventory": [],
-      "last_free_case": 1795885269,
-      "last_daily_bonus": 0,
-      "username": "ThimYT",
-      "first_name": "Yarik epta",
-      "photo_url": "https://t.me/i/userpic/320/7ArWuedVspXFF-WYI59Sh2ZVDr1oulqv8gJmF0XqAQU.svg",
-      "last_seen": 1795885938
-    },
-    "8007781318": {
-      "balance": 0.0,
-      "inventory": [],
-      "last_free_case": 1795947534,
-      "last_daily_bonus": 0,
-      "username": "Mr_PodPivasnik",
-      "first_name": ".",
-      "photo_url": "https://t.me/i/userpic/320/2DXq-FOOplSEEFLeuVhoru1EYUjfEhNRjmxHr9OnMtzmUNvDW5xN4UwgMTgnq_ro.svg",
-      "last_seen": 1795947579
-    },
-    "8484069322": {
-      "balance": 15.0,
-      "inventory": [
-        {
-          "inv_id": 41,
-          "item_id": 15,
-          "mutation": "normal",
-          "traits": []
-        },
-        {
-          "inv_id": 42,
-          "item_id": 15,
-          "mutation": "normal",
-          "traits": []
-        },
-        {
-          "inv_id": 43,
-          "item_id": 21,
-          "mutation": "normal",
-          "traits": []
-        }
-      ],
-      "last_free_case": 1795953527,
-      "last_daily_bonus": 1795980215,
-      "username": "",
-      "first_name": "Temofey prime @BrainDropDropBot",
-      "photo_url": "https://t.me/i/userpic/320/n070dQV6aSk-Uji2mpBqleZeFEfoR88J_ozlC0v_fxHLdd5xEFPv1zgsgExUz2o-.svg",
-      "last_seen": 1795980222
-    },
-    "8450028899": {
-      "balance": 3.1,
-      "inventory": [],
-      "last_free_case": 1795889787,
-      "last_daily_bonus": 0,
-      "username": "Fortolol",
-      "first_name": "#Fort# @@FarmBrainrots_bot",
-      "photo_url": "https://t.me/i/userpic/320/dkrk_H0eJczkPWKw5ZyyRJyezUMqxesWOtRpq8DkJkpyDiHZgLNlA_ecl6aulW52.svg",
-      "last_seen": 1795889885
-    },
-    "1741462977": {
-      "balance": 0.0,
-      "inventory": [],
-      "last_free_case": 1796037360,
-      "last_daily_bonus": 0,
-      "username": "paslkek",
-      "first_name": "sewrez @Brainrot_Battle @FarmBrainrots_bot",
-      "photo_url": "https://t.me/i/userpic/320/izWNPXRMLhEWDYrCF75kihGaB7rM4sxASucty8vX3CM.svg",
-      "last_seen": 1796037385
-    },
-    "demo_user_1": {
-      "balance": 0,
-      "inventory": [],
-      "last_free_case": 0,
-      "last_daily_bonus": 0,
-      "username": "",
-      "first_name": "",
-      "photo_url": "",
-      "last_seen": 0
-    }
+    
   },
-  "next_inv_id": 45,
+  "next_inv_id": 1,
   "promocodes": {
     "BRAINDROP": {
       "stock": 1,
@@ -91,17 +13,9 @@
   },
   "withdraw_requests": {},
   "topup_requests": {
-    "1": {
-      "user_id": "1741462977",
-      "username": "paslkek",
-      "first_name": "sewrez @Brainrot_Battle @FarmBrainrots_bot",
-      "status": "open",
-      "moderator": "",
-      "amount": null,
-      "created_at": 1796037336
-    }
+    
   },
-  "next_req_id": 2,
+  "next_req_id": 1,
   "daily_drops": {
     "date": "2026-11-30",
     "items": [
