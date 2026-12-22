@@ -68,6 +68,16 @@
       "first_name": "sewrez @Brainrot_Battle @FarmBrainrots_bot",
       "photo_url": "https://t.me/i/userpic/320/izWNPXRMLhEWDYrCF75kihGaB7rM4sxASucty8vX3CM.svg",
       "last_seen": 1796037385
+    },
+    "demo_user_1": {
+      "balance": 0,
+      "inventory": [],
+      "last_free_case": 0,
+      "last_daily_bonus": 0,
+      "username": "",
+      "first_name": "",
+      "photo_url": "",
+      "last_seen": 0
     }
   },
   "next_inv_id": 45,
