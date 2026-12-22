@@ -1,6 +1,15 @@
 {
   "users": {
-    
+    "9173361921": {
+      "balance": 0,
+      "inventory": [],
+      "last_free_case": 0,
+      "last_daily_bonus": 0,
+      "username": "ThimYT",
+      "first_name": "Yarik Epta @Brainrot_Battle",
+      "photo_url": "https://t.me/i/userpic/320/Pi9iUSLpLAyek42dVwHWdiICj0h85iG06emkLmOT8dC8G0h1uh_DMV0R6rgmnwQz.svg",
+      "last_seen": 1797967436
+    }
   },
   "next_inv_id": 1,
   "promocodes": {
@@ -12,9 +21,7 @@
     }
   },
   "withdraw_requests": {},
-  "topup_requests": {
-    
-  },
+  "topup_requests": {},
   "next_req_id": 1,
   "daily_drops": {
     "date": "2026-11-30",
