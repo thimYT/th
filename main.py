@@ -158,7 +158,7 @@ ITEMS_DB = {
     107: {"id": 107, "name": "Moby Bros", "price": 1000, "rarity": "legendary", "image": "/images/item107.png", "fallback": "🐉"},
     108: {"id": 108, "name": "Love Love Bear", "price": 1050, "rarity": "legendary", "image": "/images/item108.png", "fallback": "🐉"},
     109: {"id": 109, "name": "Dragon Canelloni", "price": 1100, "rarity": "legendary", "image": "/images/item109.png", "fallback": "🐉"},
-    110: {"id": 110, "name": "Cola Cat", "price": 1250, "rarity": "legendary", "image": "/images/item109.png", "fallback": "🐉"},
+    110: {"id": 110, "name": "Cola Cat", "price": 1250, "rarity": "legendary", "image": "/images/item110.png", "fallback": "🐉"},
 }
 
 MUTABLE_RARITIES = {"legendary", "mythic"}
