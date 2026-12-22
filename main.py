@@ -307,11 +307,7 @@ CASES_DB = {
     5: {"id": 5, "name": "we got buffed", "category": "limited", "expires_at": 1795629600, "price": 68,
         "image": "/images/case5.png", "fallback": "⏳",
         "drops": [{"item_id": 40, "weight": 52.5}, {"item_id": 41, "weight": 47.5}]},
-    6: {"id": 6, "name": "zahar_99d", "category": "partner", "price": 31, "partner_id": "8450028899",
-        "partner_percent": 10, "image": "/images/case6.png", "fallback": "💎",
-        "drops": [{"item_id": 6, "weight": 40}, {"item_id": 9, "weight": 25}, {"item_id": 14, "weight": 20},
-                  {"item_id": 19, "weight": 10}, {"item_id": 35, "weight": 5}]},
-    7: {"id": 7, "name": "Garama", "category": "regular", "price": 100, "image": "/images/case7.png", "fallback": "💎",
+    6: {"id": 6, "name": "Garama", "category": "regular", "price": 100, "image": "/images/case7.png", "fallback": "💎",
         "drops": [{"item_id": 25, "weight": 30}, {"item_id": 35, "weight": 30}, {"item_id": 36, "weight": 27.5},
                   {"item_id": 53, "weight": 7.5}, {"item_id": 70, "weight": 5}]},
 }
