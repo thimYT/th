@@ -85,7 +85,9 @@ ITEMS_DB = {
     36: {"id": 36, "name": "Garama", "price": 55, "rarity": "legendary", "image": "/images/item36.png", "fallback": "🐉"},
     37: {"id": 37, "name": "Los Tic-Tacs", "price": 57, "rarity": "legendary", "image": "/images/item37.png", "fallback": "🐉"},
     38: {"id": 38, "name": "Cash Or Card", "price": 60, "rarity": "legendary", "image": "/images/item38.png", "fallback": "🐉"},
+    111: {"id": 111, "name": "Spinny Bros", "price": 62, "rarity": "legendary", "image": "/images/item111.png", "fallback": "🐉"},
     39: {"id": 39, "name": "Ventoliero", "price": 63, "rarity": "legendary", "image": "/images/item39.png", "fallback": "🐉"},
+    112: {"id": 112, "name": "Tang Bros", "price": 65, "rarity": "legendary", "image": "/images/item111.png", "fallback": "🐉"},
     40: {"id": 40, "name": "Orbi Mochi", "price": 66, "rarity": "legendary", "image": "/images/item40.png", "fallback": "🐉"},
     41: {"id": 41, "name": "Pretzo Robo", "price": 70, "rarity": "mythic", "image": "/images/item41.png", "fallback": "🐉"},
     42: {"id": 42, "name": "Los Spagettis", "price": 75, "rarity": "legendary", "image": "/images/item42.png", "fallback": "🐉"},
@@ -156,6 +158,7 @@ ITEMS_DB = {
     107: {"id": 107, "name": "Moby Bros", "price": 1000, "rarity": "legendary", "image": "/images/item107.png", "fallback": "🐉"},
     108: {"id": 108, "name": "Love Love Bear", "price": 1050, "rarity": "legendary", "image": "/images/item108.png", "fallback": "🐉"},
     109: {"id": 109, "name": "Dragon Canelloni", "price": 1100, "rarity": "legendary", "image": "/images/item109.png", "fallback": "🐉"},
+    110: {"id": 110, "name": "Cola Cat", "price": 1250, "rarity": "legendary", "image": "/images/item109.png", "fallback": "🐉"},
 }
 
 MUTABLE_RARITIES = {"legendary", "mythic"}
