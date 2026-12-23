@@ -2,8 +2,15 @@
   "users": {
     "9173361921": {
       "balance": 0,
-      "inventory": [],
-      "last_free_case": 0,
+      "inventory": [
+        {
+          "inv_id": 1,
+          "item_id": 1,
+          "mutation": "normal",
+          "traits": []
+        }
+      ],
+      "last_free_case": 1798035469,
       "last_daily_bonus": 0,
       "username": "ThimYT",
       "first_name": "Yarik Epta @Brainrot_Battle",
@@ -21,7 +28,7 @@
       "last_seen": 1797967526
     }
   },
-  "next_inv_id": 1,
+  "next_inv_id": 2,
   "promocodes": {
     "BRAINDROP": {
       "stock": 1,
@@ -34,24 +41,24 @@
   "topup_requests": {},
   "next_req_id": 1,
   "daily_drops": {
-    "date": "2026-11-30",
+    "date": "2026-12-23",
     "items": [
       {
-        "ts": 1796037360,
-        "user_id": "1741462977",
-        "username": "paslkek",
-        "first_name": "sewrez @Brainrot_Battle @FarmBrainrots_bot",
-        "photo_url": "https://t.me/i/userpic/320/izWNPXRMLhEWDYrCF75kihGaB7rM4sxASucty8vX3CM.svg",
+        "ts": 1798035469,
+        "user_id": "9173361921",
+        "username": "ThimYT",
+        "first_name": "Yarik Epta @Brainrot_Battle",
+        "photo_url": "https://t.me/i/userpic/320/Pi9iUSLpLAyek42dVwHWdiICj0h85iG06emkLmOT8dC8G0h1uh_DMV0R6rgmnwQz.svg",
         "source": "free_case",
-        "item_id": 3,
-        "name": "Los Mobilis",
+        "item_id": 1,
+        "name": "Gub",
         "rarity": "common",
-        "image": "/images/item3.png",
-        "fallback": "🪖",
+        "image": "/images/item1.png",
+        "fallback": "🗡️",
         "mutation": "normal",
         "mutation_icon": "/images/mutation.png",
         "mutation_mult": 1.0,
-        "price": 9.0
+        "price": 5.0
       }
     ]
   },
