@@ -1,7 +1,7 @@
 {
   "users": {
     "9173361921": {
-      "balance": 8450.0,
+      "balance": 7675.0,
       "inventory": [
         {
           "inv_id": 2,
@@ -68,6 +68,36 @@
           "item_id": 112,
           "mutation": "normal",
           "traits": []
+        },
+        {
+          "inv_id": 13,
+          "item_id": 111,
+          "mutation": "normal",
+          "traits": []
+        },
+        {
+          "inv_id": 14,
+          "item_id": 111,
+          "mutation": "normal",
+          "traits": []
+        },
+        {
+          "inv_id": 15,
+          "item_id": 111,
+          "mutation": "normal",
+          "traits": []
+        },
+        {
+          "inv_id": 16,
+          "item_id": 112,
+          "mutation": "normal",
+          "traits": []
+        },
+        {
+          "inv_id": 17,
+          "item_id": 111,
+          "mutation": "normal",
+          "traits": []
         }
       ],
       "last_free_case": 1798035469,
@@ -88,7 +118,7 @@
       "last_seen": 1797967526
     }
   },
-  "next_inv_id": 13,
+  "next_inv_id": 18,
   "promocodes": {
     "BRAINDROP": {
       "stock": 1,
@@ -306,6 +336,91 @@
         "mutation_icon": "/images/mutation.png",
         "mutation_mult": 1.0,
         "price": 65.0
+      },
+      {
+        "ts": 1798035590,
+        "user_id": "9173361921",
+        "username": "ThimYT",
+        "first_name": "Yarik Epta @Brainrot_Battle",
+        "photo_url": "https://t.me/i/userpic/320/Pi9iUSLpLAyek42dVwHWdiICj0h85iG06emkLmOT8dC8G0h1uh_DMV0R6rgmnwQz.svg",
+        "source": "case",
+        "item_id": 111,
+        "name": "Spinny Bros",
+        "rarity": "legendary",
+        "image": "/images/item111.png",
+        "fallback": "🐉",
+        "mutation": "normal",
+        "mutation_icon": "/images/mutation.png",
+        "mutation_mult": 1.0,
+        "price": 62.0
+      },
+      {
+        "ts": 1798035590,
+        "user_id": "9173361921",
+        "username": "ThimYT",
+        "first_name": "Yarik Epta @Brainrot_Battle",
+        "photo_url": "https://t.me/i/userpic/320/Pi9iUSLpLAyek42dVwHWdiICj0h85iG06emkLmOT8dC8G0h1uh_DMV0R6rgmnwQz.svg",
+        "source": "case",
+        "item_id": 111,
+        "name": "Spinny Bros",
+        "rarity": "legendary",
+        "image": "/images/item111.png",
+        "fallback": "🐉",
+        "mutation": "normal",
+        "mutation_icon": "/images/mutation.png",
+        "mutation_mult": 1.0,
+        "price": 62.0
+      },
+      {
+        "ts": 1798035590,
+        "user_id": "9173361921",
+        "username": "ThimYT",
+        "first_name": "Yarik Epta @Brainrot_Battle",
+        "photo_url": "https://t.me/i/userpic/320/Pi9iUSLpLAyek42dVwHWdiICj0h85iG06emkLmOT8dC8G0h1uh_DMV0R6rgmnwQz.svg",
+        "source": "case",
+        "item_id": 111,
+        "name": "Spinny Bros",
+        "rarity": "legendary",
+        "image": "/images/item111.png",
+        "fallback": "🐉",
+        "mutation": "normal",
+        "mutation_icon": "/images/mutation.png",
+        "mutation_mult": 1.0,
+        "price": 62.0
+      },
+      {
+        "ts": 1798035590,
+        "user_id": "9173361921",
+        "username": "ThimYT",
+        "first_name": "Yarik Epta @Brainrot_Battle",
+        "photo_url": "https://t.me/i/userpic/320/Pi9iUSLpLAyek42dVwHWdiICj0h85iG06emkLmOT8dC8G0h1uh_DMV0R6rgmnwQz.svg",
+        "source": "case",
+        "item_id": 112,
+        "name": "Tang Bros",
+        "rarity": "legendary",
+        "image": "/images/item112.png",
+        "fallback": "🐉",
+        "mutation": "normal",
+        "mutation_icon": "/images/mutation.png",
+        "mutation_mult": 1.0,
+        "price": 65.0
+      },
+      {
+        "ts": 1798035590,
+        "user_id": "9173361921",
+        "username": "ThimYT",
+        "first_name": "Yarik Epta @Brainrot_Battle",
+        "photo_url": "https://t.me/i/userpic/320/Pi9iUSLpLAyek42dVwHWdiICj0h85iG06emkLmOT8dC8G0h1uh_DMV0R6rgmnwQz.svg",
+        "source": "case",
+        "item_id": 111,
+        "name": "Spinny Bros",
+        "rarity": "legendary",
+        "image": "/images/item111.png",
+        "fallback": "🐉",
+        "mutation": "normal",
+        "mutation_icon": "/images/mutation.png",
+        "mutation_mult": 1.0,
+        "price": 62.0
       }
     ]
   },
